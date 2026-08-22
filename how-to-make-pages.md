@@ -38,7 +38,7 @@
     ```
 
     ```markdown
-    # 默认创建的内容如下
+    # 默认创建的draft内容如下
     +++
     date = '2026-08-22T18:34:18+08:00'
     draft = true
@@ -50,8 +50,8 @@
 
     ```powershell
     # 启动服务查看，可以登陆网页查看
-    hugo server --buildDrafts
-    hugo server -D
+    hugo server --buildDrafts						# 把创建的draft转为html
+    hugo server -D								    # 
     # 随后可以在 http://localhost:1313 上面查看
     ```
 
@@ -66,7 +66,7 @@
     ```
     
     ```cmd
-    # 发布服务
+    # 发布服务————启动本地服务器，生成静态文件到磁盘，不渲染草稿
     hugo
     ```
     

@@ -2,6 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://relishleisure.github.io/github-pages-repo/posts/hellohugo/</loc>
+  </url><url>
+    <loc>https://relishleisure.github.io/github-pages-repo/posts/level1/hellohugo/</loc>
+  </url><url>
     <loc>https://relishleisure.github.io/github-pages-repo/categories/</loc>
   </url><url>
     <loc>https://relishleisure.github.io/github-pages-repo/posts/</loc>

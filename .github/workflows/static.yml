@@ -34,7 +34,7 @@ jobs:
       
       # 关键：在编译输出目录创建.nojekyll，禁止Jekyll处理
       - name: Create .nojekyll
-        run: touch public/.nojekyll
+        run: touch .nojekyll
         
       - name: Setup Pages
         uses: actions/configure-pages@v5

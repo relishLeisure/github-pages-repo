@@ -1,4 +1,5 @@
-baseURL = 'https://relishleisure.github.io/github-pages-repo/public/'
+baseURL = 'https://relishleisure.github.io/github-pages-repo/'
 languageCode = 'cn-zh'
 title = '我的 Hugo 网站'
 theme = 'ananke'
+publishDir = "docs"		

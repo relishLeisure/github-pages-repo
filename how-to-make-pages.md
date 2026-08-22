@@ -58,36 +58,18 @@
     ```toml
     # config.toml
     # 配置服务(服务发布的网址)
-    baseURL = 'https://relishleisure.github.io/github-pages-repo/public/'	# 注意这里带了 public 而且以 / 结尾
+    baseURL = 'https://relishleisure.github.io/github-pages-repo/'
     languageCode = 'cn-zh'
     title = '我的新 Hugo 网站'
     theme = 'ananke'
+    publishDir = "docs"		
     ```
-
+    
     ```cmd
     # 发布服务
     hugo
-    # 访问网址
-    https://relishleisure.github.io/github-pages-repo/
     ```
-
-  - github 相关设置
-
-    问题：部署后访问不到页面，报404错误问题
-
-    ```markdown
-    github仓库 setting >> pages >> build & deploy >> 使用github actions
-    注意部署
     
-    ```
-
-    注意
-
-    ```.gitignore
-    public/			# 这个需要忽略，github 用命令自己构建
-    # content/		# 这个不能写进去
-    ```
-
     
 
 1.2方法二：
@@ -99,6 +81,25 @@
 
 
 
+
+# git出现的问题与解决
+
+1.代码合并问题
+
+```cmd
+# 
+git pull origin master --rebase
+```
+
+
+
+2.修改了 .gitignore ,之后文件重新追踪
+
+```cmd
+#
+git rm -r --cached .
+git add .
+```
 
 
 

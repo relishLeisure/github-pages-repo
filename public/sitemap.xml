@@ -2,12 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://relishleisure.github.io/github-pages-repo/categories/</loc>
+    <loc>http://localhost:1313/github-pages-repo/posts/my-first-post/</loc>
+    <lastmod>2026-08-22T18:34:18+08:00</lastmod>
   </url><url>
-    <loc>https://relishleisure.github.io/github-pages-repo/posts/</loc>
+    <loc>http://localhost:1313/github-pages-repo/posts/</loc>
+    <lastmod>2026-08-22T18:34:18+08:00</lastmod>
   </url><url>
-    <loc>https://relishleisure.github.io/github-pages-repo/tags/</loc>
+    <loc>http://localhost:1313/github-pages-repo/</loc>
+    <lastmod>2026-08-22T18:34:18+08:00</lastmod>
   </url><url>
-    <loc>https://relishleisure.github.io/github-pages-repo/</loc>
+    <loc>http://localhost:1313/github-pages-repo/categories/</loc>
+  </url><url>
+    <loc>http://localhost:1313/github-pages-repo/tags/</loc>
   </url>
 </urlset>

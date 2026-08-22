@@ -1,22 +1,15 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
-		<title>My New Hugo Project</title>
-		<link>https://example.org/</link>
-		<description>Recent content on My New Hugo Project</description>
+		<title>我的 Hugo 网站</title>
+		<link>https://relishleisure.github.io/github-pages-repo/</link>
+		<description>Recent content on 我的 Hugo 网站</description>
 		<generator>Hugo</generator>
-		<language>en-us</language>
+		<language>cn-zh</language>
 		
 		
 		
 		
-			<atom:link href="https://example.org/index.xml" rel="self" type="application/rss+xml" />
-			<item>
-				<title></title>
-				<link>https://example.org/test/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/test/</guid>
-				<description></description>
-			</item>
+			<atom:link href="https://relishleisure.github.io/github-pages-repo/index.xml" rel="self" type="application/rss+xml" />
 	</channel>
 </rss>
